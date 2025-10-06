@@ -1,0 +1,6 @@
+app.py
+requirements.txt
+templates/   ← كامل مجلد HTML
+static/      ← كامل مجلد CSS + لوجو
+.gitignore
+README.md
